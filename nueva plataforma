@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Moovatrends - Home Final</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.cdnfonts.com/css/satoshi" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#FFDE00",
+                        "background-light": "#FFFFFF",
+                        "background-dark": "#111111",
+                    },
+                    fontFamily: {
+                        "sans": ["Satoshi", "sans-serif"],
+                        "display": ["Satoshi", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer base {
+            body {
+                @apply font-sans bg-background-light dark:bg-background-dark text-[#111111] dark:text-white transition-colors duration-300;
+            }
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        body {
+            min-height: max(884px, 100dvh);
+        }
+        .official-logo {
+            height: 32px;
+            width: auto;
+            object-fit: contain;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="antialiased font-sans">
+<header class="sticky top-0 z-50 bg-white dark:bg-background-dark border-b border-gray-50 dark:border-gray-900">
+<div class="flex items-center justify-between p-4 h-16">
+<div class="flex-1 flex justify-start">
+<span class="material-symbols-outlined text-[28px]">menu</span>
+</div>
+<div class="flex-none">
+<img alt="Moovatrends" class="official-logo dark:invert" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMzirM7LB7AxGn2fyEdnJmjuOnUL65iBo4eNM0Bb-M9YEoivmhBRD6xJGSKkhYKyl_jGCMFKl6dDqKI3esacOeIBeZG1jnmeLQ89JlCus58GMLjggl3UF1YWMiPWK0TkP4yNGJP3pUoEmVq1VB7OByPNNrncEy_V9S5teGbpvuw6fMKfkghbjcMm9m_sjzjktQl_dvFTVakHSk6v8JLw0BR0G3eFQpF8kwfoTkjm-hypekL95nYxGaNrI_4u1O9Z68vsZmaPbVY1g"/>
+</div>
+<div class="flex-1 flex justify-end">
+<button class="relative">
+<span class="material-symbols-outlined text-[28px]">shopping_bag</span>
+</button>
+</div>
+</div>
+<div class="px-4 pb-4">
+<div class="flex w-full items-center rounded-lg bg-[#F5F5F7] dark:bg-gray-800 h-10 px-3">
+<span class="material-symbols-outlined text-gray-400 text-xl">search</span>
+<input class="w-full border-none bg-transparent focus:outline-0 focus:ring-0 text-[#111111] dark:text-white placeholder:text-gray-400 px-2 text-sm font-medium" placeholder="Buscar en Moovatrends..." type="text"/>
+</div>
+</div>
+</header>
+<main class="pb-24">
+<div class="p-4">
+<div class="relative h-[480px] flex flex-col items-center justify-center rounded-2xl overflow-hidden p-8 text-center" style='background-image: linear-gradient(to bottom, rgba(0,0,0,0.2), rgba(0,0,0,0.4)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuCER07w_027nSZDe4NBDPZ0NC43E4waSTbgAllkdRqKsZa6D3fAeXYFe6LFd5OKSIYvyapxPoM7G0pMmbX4rZyjJ82Rwf3aTZJsiAGHVJGijI5oZ8eAWUYdncCZYnhxhqtklNDPqMmtmQfMJg_yCDMvSBAxnhzGrl0kpQv72PNaF8sGpKeNri3QOK_ADF6WnjXOaPRavEc-7uRlWUmCfmnlHVQmy_UCw048DWAeHriBBr56MvlikGXxQKDONjndXB1-33h6EX2GeZ8"); background-size: cover; background-position: center;'>
+<div class="flex flex-col gap-1 mb-8">
+<h2 class="text-white text-5xl font-black leading-none tracking-tighter">DECO &amp; TENDENCIAS</h2>
+<p class="text-white/90 text-xs font-bold uppercase tracking-[0.3em]">Exclusividad en cada detalle</p>
+</div>
+<button class="bg-primary text-black px-12 py-4 rounded-full font-black text-sm uppercase tracking-widest shadow-xl active:scale-95 transition-transform">
+                    COMPRAR AHORA
+                </button>
+</div>
+</div>
+<div class="px-4 py-2">
+<div class="bg-black dark:bg-white rounded-xl p-3 text-center">
+<p class="text-[10px] font-black text-white dark:text-black uppercase tracking-[0.2em]">Envío gratis en compras superiores a $150.000</p>
+</div>
+</div>
+<section class="py-6">
+<div class="flex items-center justify-between px-4 mb-5">
+<h3 class="text-black dark:text-white text-base font-black uppercase tracking-tight">Categorías</h3>
+</div>
+<div class="flex overflow-x-auto px-4 gap-6 hide-scrollbar">
+<div class="flex flex-col items-center gap-3 min-w-[80px]">
+<div class="w-20 h-20 rounded-full overflow-hidden border border-gray-100 dark:border-gray-800 bg-gray-50" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCvYw90lX8vCLqgfCvq15kL4Sqys2IjBpMpN7wI3NAYiiegseX36xsTt-2RldQdS0Qv-etg7r_7-zifEBliG9KLX7i3S4fzqBNiA_5pg9NLP58Ip04SRRtqwhoTmis93qNwaneXxOibcwOK_MUaI6-CdKlMpFBCG8IBkQrFCAsavsnYUYkS1i1LIoHwZW1ZWAx4UIu-smdW36zfOkLZWt0-qkx3MO-ZdcJvfZIgT7zD5HXxJVOr7zy-mg_UADSBw7xSjBXmPB5pkQQ"); background-size: cover; background-position: center;'></div>
+<span class="text-[10px] font-black uppercase tracking-wider text-black dark:text-white text-center">Hogar</span>
+</div>
+<div class="flex flex-col items-center gap-3 min-w-[80px]">
+<div class="w-20 h-20 rounded-full overflow-hidden border border-gray-100 dark:border-gray-800 bg-gray-50" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAezzXKWGIFn9bO0laAkP-j_bQqi0upO-mBHuxIRp_eZ4v5BOaHEYNeqvkeXAdPxTfeg9acCwWSbu6QiDsk8fBqp1FjVkgLGcAB7IiCoWhMsXgbmhkS3kWI8ri7tG25_gjsjd6IkbPFClGiXBfzNQCIbgwG0n6YLqB7IjO_dMcpakIXcv4XZTPFWMJGkkCIXo3CILFonpIg6IYL_mKzSVfXCjJUMe3T76NqIvH6ROzHks0jjwZjp6x9Jgf7zV-ntxkU5ZXU8f6bztc"); background-size: cover; background-position: center;'></div>
+<span class="text-[10px] font-black uppercase tracking-wider text-black dark:text-white text-center leading-tight">Cocina y<br/>Bazar</span>
+</div>
+<div class="flex flex-col items-center gap-3 min-w-[80px]">
+<div class="w-20 h-20 rounded-full overflow-hidden border border-gray-100 dark:border-gray-800 bg-gray-50" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAEOsG6yOZLuLrl51UKAAgiynTxcRa8vFXtqERgEB2-EExGn9WWDNbbr8pG9I1kLTiOxG98_b7hqw66AxGzwmqeoGHc-UBwoCCj1P605qgFny98v889gcAtkJYhRDLiGwM4TBobes4wwGgsjw9B7TwvnFF8Iz8MPrSV0PAeRYhCiS316OGuTR4ACG6Zgvfrkdfs52mVNCQ619ts9uugCJEIaYAPKm4pM9tWnyzOym9bJrZHPIiHP6c0a_VXKiZBD0L16azYAxxLn9Q"); background-size: cover; background-position: center;'></div>
+<span class="text-[10px] font-black uppercase tracking-wider text-black dark:text-white text-center">Organización</span>
+</div>
+<div class="flex flex-col items-center gap-3 min-w-[80px]">
+<div class="w-20 h-20 rounded-full overflow-hidden border border-gray-100 dark:border-gray-800 bg-gray-50" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDhKcZz1EAPwHO2eGz6eLiW_O4T16y8DIkmfPjp2CJPbck8dzOztI1Y3O4DBBf5vDDQO3fyo4LqA42YOCNzwkuqEm8AZ9gVi8Bb_TAI4_fc-1zRiIkI1wNR2BX47l2lsWINT8A8KiskoCnMSMQ-PV95uvvukyGyPaOMAjH5Fj5xCSCqdfFRe8UrIrV1J5ORph4DfGPw1b3uK1o10CPfDFAcGVuwl7pvkUgrpacCnLIzt2UsVu3MLV7vHDkjqZ7NuFohrMFP6-NpRko"); background-size: cover; background-position: center;'></div>
+<span class="text-[10px] font-black uppercase tracking-wider text-black dark:text-white text-center leading-tight">Gadgets y<br/>Tecnología</span>
+</div>
+</div>
+</section>
+<section class="px-4 py-4">
+<div class="flex items-center justify-between mb-6">
+<h3 class="text-black dark:text-white text-base font-black uppercase tracking-tight">Destacados</h3>
+<span class="text-black dark:text-white text-[10px] font-black uppercase tracking-widest border-b-2 border-primary pb-0.5">Ver todo</span>
+</div>
+<div class="grid grid-cols-2 gap-x-4 gap-y-8">
+<div class="flex flex-col gap-3">
+<div class="relative aspect-[4/5] rounded-2xl overflow-hidden bg-gray-100 dark:bg-gray-900">
+<img alt="Almohadón de Lino" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSbDbhvn4bzxiaIq7zlV4Tp6EjyXknpCtQ0UiUVK2vgRNPIKK4zERcuSMnpINlRQ9fj1KFdtRwWyBB0tnx8-idGhCZA830KuekNuNhec82eArFPg8_5d3GWKPIhqWit6ZZMalSfeUcIjbg4H68NMnn_x51AMwREe0wLxPyT9Pu0LxNNNkmKNyaEEDTxt_0iTnKPAin6s2YJ_ghEqGK0RLofUTxNAJhD1MzXGf5QzN_G-jI3jrdbPsthjO0RlSaMSi8zZEZ9ACxadM"/>
+<button class="absolute top-3 right-3 bg-white/90 dark:bg-black/80 rounded-full size-8 flex items-center justify-center text-black dark:text-white shadow-sm">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div>
+<p class="text-black dark:text-white text-xs font-black uppercase tracking-tight truncate">Almohadón de Lino</p>
+<div class="flex items-center justify-between mt-1.5">
+<span class="text-black dark:text-white text-sm font-bold">$45.000</span>
+<button class="bg-primary text-black size-8 rounded-full flex items-center justify-center shadow-lg active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-[20px] font-black">add</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="relative aspect-[4/5] rounded-2xl overflow-hidden bg-gray-100 dark:bg-gray-900">
+<img alt="Vaso de Cerámica" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQjtleTnfbkKNSAUwP3ySC6_s6Ngu1a-kQ0cjwblDLqez-U4swr_3PSbiaXHotcnFXceQouXKrPFvE5TapdpvN6rLzyXdU98ciA8b8i5SnlVkJMz2lw0tkgZwjIPIwRUT1DV-5SvstRc6B0Mxh2VrYG3Ey0sES0qj7pk5PiiktjWuTo9MzaxpcXWlhy9zBjBiWEWxt63baTpa_d0mE4IW63blhbk6u11mQRvDTfUfaq-QDkqqBOzWrEsdEpe4fsxzseKP3A_MxHSE"/>
+<button class="absolute top-3 right-3 bg-white/90 dark:bg-black/80 rounded-full size-8 flex items-center justify-center text-black dark:text-white shadow-sm">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div>
+<p class="text-black dark:text-white text-xs font-black uppercase tracking-tight truncate">Vaso de Cerámica</p>
+<div class="flex items-center justify-between mt-1.5">
+<span class="text-black dark:text-white text-sm font-bold">$12.500</span>
+<button class="bg-primary text-black size-8 rounded-full flex items-center justify-center shadow-lg active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-[20px] font-black">add</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="relative aspect-[4/5] rounded-2xl overflow-hidden bg-gray-100 dark:bg-gray-900">
+<img alt="Lámpara Minimalista" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChpYm7w0wGEFPNoEfgq8fNvfB9Opxn-_jNeNqjTKwPOynHMsTIbcQWv8rz9B1_fDFvdLhBxcStp49sCHvXXmu-FnE4H9iof_naq6UtqpGf5eV9XmEVZbHBDEYf7iKqX42Rhs2xCTzSMKPeoJngdoPlMfHI-XjvWiuPK2iK39LuhJRGE-yuQS-nXiG1ddcbjkZ95c_x0EaDLdjMgF330me6POdU_oa5G_sqkwIHyHTXXGz6Q8Y-teK3iWqL65LCg0KhoRjWnBXUonQ"/>
+<button class="absolute top-3 right-3 bg-white/90 dark:bg-black/80 rounded-full size-8 flex items-center justify-center text-black dark:text-white shadow-sm">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div>
+<p class="text-black dark:text-white text-xs font-black uppercase tracking-tight truncate">Lámpara Minimalista</p>
+<div class="flex items-center justify-between mt-1.5">
+<span class="text-black dark:text-white text-sm font-bold">$89.000</span>
+<button class="bg-primary text-black size-8 rounded-full flex items-center justify-center shadow-lg active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-[20px] font-black">add</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="relative aspect-[4/5] rounded-2xl overflow-hidden bg-gray-100 dark:bg-gray-900">
+<img alt="Manta de Algodón" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvFzlF-J6rA5Ph2W428cy20P3FZsC_JAXXlKnM4iglTOH1RZhY-p2TVj0dNsAkCFbPYKIDof9TgFyQTGCUJEydI8YpqYp8TdJCKCZj07VMwTdluPR1-mpWdWHl2jtRAhxs8R0iuRhoKBkidOibSA-cWubkEWE0qqtf_FoHwkcvYzxtyxZpE1tzF83eEHriJbunwdmwHiA_zdx-TyXJbvuvrQQnra4fyNeujEddYWXGuk4Uw-9nmCHrdQw77wUCKxvnYO-XidCtWfg"/>
+<button class="absolute top-3 right-3 bg-white/90 dark:bg-black/80 rounded-full size-8 flex items-center justify-center text-black dark:text-white shadow-sm">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div>
+<p class="text-black dark:text-white text-xs font-black uppercase tracking-tight truncate">Manta de Algodón</p>
+<div class="flex items-center justify-between mt-1.5">
+<span class="text-black dark:text-white text-sm font-bold">$54.000</span>
+<button class="bg-primary text-black size-8 rounded-full flex items-center justify-center shadow-lg active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-[20px] font-black">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<nav class="fixed bottom-0 left-0 right-0 bg-white/95 dark:bg-background-dark/95 backdrop-blur-md border-t border-gray-100 dark:border-gray-800 px-8 py-3 flex justify-between items-center z-50">
+<div class="flex flex-col items-center text-black dark:text-white">
+<span class="material-symbols-outlined text-[26px]">home</span>
+<span class="text-[9px] font-black mt-1 uppercase tracking-widest">Inicio</span>
+</div>
+<div class="flex flex-col items-center text-gray-400">
+<span class="material-symbols-outlined text-[26px]">grid_view</span>
+<span class="text-[9px] font-black mt-1 uppercase tracking-widest">Categorías</span>
+</div>
+<div class="flex flex-col items-center text-gray-400">
+<span class="material-symbols-outlined text-[26px]">shopping_cart</span>
+<span class="text-[9px] font-black mt-1 uppercase tracking-widest">Carrito</span>
+</div>
+<div class="flex flex-col items-center text-gray-400">
+<span class="material-symbols-outlined text-[26px]">person</span>
+<span class="text-[9px] font-black mt-1 uppercase tracking-widest">Perfil</span>
+</div>
+</nav>
+
+</body></html>
